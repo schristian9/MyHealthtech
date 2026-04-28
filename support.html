@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DecodeDx Support</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="sticky top-0 z-50 px-4 pt-4">
+    <div class="surface mx-auto flex max-w-[92rem] items-center justify-between rounded-2xl px-5 py-4">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="brand-mark flex h-11 w-11 items-center justify-center rounded-full">
+          <svg viewBox="0 0 48 48" class="h-7 w-7" aria-hidden="true"><defs><linearGradient id="royalLogoSupport" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#3d5fc0"></stop><stop offset="100%" stop-color="#17398f"></stop></linearGradient></defs><path d="M24 6c7 0 13 5.1 13 12.9 0 10.7-13 22.1-13 22.1S11 29.6 11 18.9C11 11.1 17 6 24 6Z" fill="url(#royalLogoSupport)" opacity="0.18"></path><path d="M24 10.5c4.8 0 8.8 3.6 8.8 8.6 0 6.5-8.8 14.4-8.8 14.4s-8.8-7.9-8.8-14.4c0-5 4-8.6 8.8-8.6Z" fill="none" stroke="#1f4297" stroke-width="1.8"></path><path d="M17.5 24h4.2l1.6-3.5 2.7 6.1 2.2-4.4h3.8" fill="none" stroke="#1f4297" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+        </div>
+        <div><p class="brand-wordmark">DecodeDx</p><p class="text-xs text-slate-500">Digital health intelligence</p></div>
+      </a>
+      <nav class="hidden items-center gap-6 text-sm text-slate-500 lg:flex">
+        <a href="index.html" class="transition hover:text-sky-300">Home</a>
+        <a href="features.html" class="transition hover:text-sky-300">Features</a>
+        <a href="about.html" class="transition hover:text-sky-300">About</a>
+        <a href="dashboard.html" class="transition hover:text-sky-300">Dashboard</a>
+        <a href="support.html" class="text-sky-300">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3"><a href="#" class="hidden rounded-xl px-4 py-2 text-sm font-medium cta-secondary md:inline-flex">Sign In</a><a href="support.html" class="inline-flex rounded-xl px-4 py-2 text-sm font-semibold cta-primary">Get Started</a></div>
+    </div>
+  </header>
+  <main class="page-shell">
+    <section class="surface page-hero reveal-up">
+      <p class="eyebrow text-xs font-semibold text-sky-300/80">Support</p>
+      <h1 class="page-title mt-3">Get help with reports, privacy, or platform access.</h1>
+      <p class="page-copy">Need support or want to know whether your report type is supported? Reach out directly and we’ll help you get started.</p>
+    </section>
+
+    <section class="mt-10 grid gap-6 lg:grid-cols-[0.95fr_1.05fr]">
+      <div class="surface rounded-2xl p-6 reveal-up">
+        <p class="text-sm font-medium text-white">Email contact</p>
+        <div class="mt-6 rounded-2xl border border-sky-300/10 bg-white/3 p-5">
+          <p class="text-sm font-medium text-white">support@decodedx.health</p>
+          <p class="mt-2 text-sm text-slate-300">Response times are typically within one business day.</p>
+        </div>
+      </div>
+
+      <div class="grid gap-6">
+        <form class="surface rounded-2xl p-6 reveal-up">
+          <div class="grid gap-4 md:grid-cols-2">
+            <input class="support-input rounded-xl px-4 py-3 text-sm outline-none" type="text" placeholder="Name" />
+            <input class="support-input rounded-xl px-4 py-3 text-sm outline-none" type="email" placeholder="Email" />
+          </div>
+          <input class="support-input mt-4 w-full rounded-xl px-4 py-3 text-sm outline-none" type="text" placeholder="Subject" />
+          <textarea class="support-input mt-4 min-h-[150px] w-full rounded-xl px-4 py-3 text-sm outline-none" placeholder="How can we help?"></textarea>
+          <button type="button" class="mt-4 inline-flex rounded-xl px-5 py-3 text-sm font-semibold cta-primary">Send Message</button>
+        </form>
+
+        <div class="surface rounded-2xl p-6 reveal-up">
+          <div class="mb-4 flex items-center justify-between"><h2 class="text-2xl font-semibold text-white">FAQ</h2><i data-lucide="help-circle" class="h-5 w-5 text-sky-300"></i></div>
+          <div class="space-y-4 text-sm">
+            <div class="rounded-xl bg-white/3 p-4"><p class="font-medium text-white">What reports are supported?</p><p class="mt-2 leading-6 text-slate-300">Common chemistry, lipid, hormone, CBC, and metabolic panel report formats are supported.</p></div>
+            <div class="rounded-xl bg-white/3 p-4"><p class="font-medium text-white">How is data privacy handled?</p><p class="mt-2 leading-6 text-slate-300">Uploaded health data is handled with secure transport and protected workflow controls.</p></div>
+            <div class="rounded-xl bg-white/3 p-4"><p class="font-medium text-white">How accurate are the summaries?</p><p class="mt-2 leading-6 text-slate-300">Summaries clarify results, but clinical review remains important for diagnosis and decisions.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="border-t border-sky-300/10 px-4 py-10 md:px-6">
+    <div class="mx-auto flex max-w-[92rem] justify-between text-sm text-slate-400">
+      <p>© 2026 DecodeDx</p>
+      <div class="flex gap-4">
+        <a href="index.html" class="hover:text-sky-300">Home</a>
+        <a href="about.html" class="hover:text-sky-300">About</a>
+      </div>
+    </div>
+  </footer>
+  <script>lucide.createIcons();</script>
+</body>
+</html>
